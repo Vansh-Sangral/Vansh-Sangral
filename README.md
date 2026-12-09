@@ -90,9 +90,7 @@
   </a>
 
   <!-- GitLab -->
-  <a href="https://about.gitlab.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original-wordmark.svg" alt="GitLab" width="40" height="40"/>
-  </a>
+  
 
   <!-- Redis -->
   <a href="https://redis.io/" target="_blank" rel="noreferrer">
